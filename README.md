@@ -14,20 +14,17 @@
 </p>
 
 <p align="center">
-  <a href="#about">About</a> ·
-  <a href="#installation">Installation</a> ·
-  <a href="#quick-start">Quick start</a> ·
-  <a href="#hyperparameters">Hyperparameters</a> ·
-  <a href="#examples">Examples</a> ·
-  <a href="#reproducing-the-paper">Reproducing the paper</a> ·
+  <a href="#about">About</a> |
+  <a href="#installation">Installation</a> |
+  <a href="#quick-start">Quick start</a> |
+  <a href="#hyperparameters">Hyperparameters</a> |
+  <a href="#examples">Examples</a> |
+  <a href="#reproducing-the-paper">Reproducing the paper</a> |
   <a href="#citation">Citation</a>
 </p>
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/scoop-algorithm-dark.svg">
-    <img src="assets/scoop-algorithm-light.svg" alt="One iteration of Scoop: the mini-batch gradient feeds a Hutchinson estimate of the Hessian and a gradient momentum, the momentum is preconditioned and clipped, then applied as a step in the dual space" width="900">
-  </picture>
+  <img src="assets/scoop-algorithm.svg" alt="One iteration of Scoop: the mini-batch gradient feeds a Hutchinson estimate of the Hessian and a gradient momentum, the momentum is preconditioned and clipped, then applied as a step in the dual space" width="900">
 </p>
 
 > [!NOTE]
@@ -47,7 +44,7 @@ This repository contains the PyTorch implementation of Scoop, as well as supplem
 > **Scoop: An Optimization Algorithm for Profiling Attacks against Higher-Order Masking**<br>
 > Nathan Rousselot, Karine Heydemann, Loïc Masure and Vincent Migairou<br>
 > *IACR Transactions on Cryptographic Hardware and Embedded Systems*, 2025(3), 56–80.
-> [Paper](https://doi.org/10.46586/tches.v2025.i3.56-80) · [Extended version](https://eprint.iacr.org/2025/498)
+> [Paper](https://doi.org/10.46586/tches.v2025.i3.56-80) | [Extended version](https://eprint.iacr.org/2025/498)
 
 ## Installation
 
@@ -163,7 +160,7 @@ Scoop
 │   ├── analysis.py           # analytical DL-SCA model (Section 2 of the paper)
 │   └── utils.py              # AES S-box and labels construction
 ├── examples                  # scripts and notebooks, see below
-├── assets                    # figures of this README
+├── assets                    # figure of this README
 └── requirements.txt
 ```
 
