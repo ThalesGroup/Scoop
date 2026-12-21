@@ -71,8 +71,9 @@ def train_model(model, optimizer, n_epochs, train_loader, valid_loader, hessian_
             else:
                 Y_pred = model(X_batch)
             loss = F.nll_loss(Y_pred, Y_batch)/math.log(2)
-            loss.backward(create_graph=True)
-            if iter % hessian_update == hessian_update - 1:
+            update_hessian = iter % hessian_update == hessian_update - 1
+            loss.backward(create_graph=update_hessian) # the graph of the gradients is only needed to estimate the Hessian
+            if update_hessian:
                 optimizer.hutchinson_hessian() # SCOOP SPECIFIC LINE
             optimizer.step()
             train_loss += loss.item()
